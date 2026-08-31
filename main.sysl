@@ -32,9 +32,13 @@ import sh.sysl.table.*
 import sysl.buf.{Buf, buf}
 import sysl.text.{Ascii, Search, fields}
 
-// The history the arrow keys walk, kept beside the database rather than in the reader's home
-// directory: sysl has no way to ask for one, and a REPL that writes to the directory it was started
-// in is a REPL whose leavings are where the reader can see them.
+// The history the arrow keys walk, kept beside the database rather than under the reader's home
+// directory. That is now a choice rather than a limit: `sysl.fs` answers `home_dir`, `config_dir`,
+// `data_dir` and `cache_dir`, and this comment used to say sysl had no way to ask for one.
+//
+// The choice is still this one, for the reason the second half always gave — a REPL that writes to
+// the directory it was started in is a REPL whose leavings are where the reader can see them, which
+// is worth more in a program somebody is reading to learn the binding than tidiness is.
 const HistoryFile: string = ".sqlite-repl-history"
 
 const TablesSql: string = "SELECT name, type FROM sqlite_master WHERE type IN ('table', 'view') ORDER BY name"
