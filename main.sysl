@@ -81,7 +81,7 @@ show(q: &Query, style: Style) -> Result[int, Error]
 
     // The one annotation this program cannot do without: `buf()` has nothing to infer its element
     // type from until something is pushed, and it says so rather than guessing.
-    var head: Buf[&Display] = buf()
+    val head: Buf[&Display] = buf()
 
     t.set_style(style)
     t.set_dividers(true)
@@ -103,7 +103,7 @@ show(q: &Query, style: Style) -> Result[int, Error]
                 going = more
 
                 if more
-                    var row: Buf[&Display] = buf()
+                    val row: Buf[&Display] = buf()
 
                     for i in 0..<ncols
                         q.text_at(i) match
