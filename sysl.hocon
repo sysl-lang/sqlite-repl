@@ -12,13 +12,14 @@
 
 package {
   name    = "sqlite-repl"
-  version = "0.2.0"
+  version = "0.2.1"
+  sysl    = "0.6.0"
 }
 
 dependencies {
-  sqlite3   { git = "github.com/sysl-lang/sqlite3", version = "0.6.1" }
-  linenoise { git = "github.com/sysl-lang/linenoise", version = "0.3.0" }
-  table     { git = "github.com/sysl-lang/table", version = "0.1.3" }
+  sqlite3   { git = "github.com/sysl-lang/sqlite3", version = "0.7.1" }
+  linenoise { git = "github.com/sysl-lang/linenoise", version = "0.3.1" }
+  table     { git = "github.com/sysl-lang/table", version = "0.1.4" }
 }
 
 // The union of what the three ask for, said again here because a program states its own needs rather

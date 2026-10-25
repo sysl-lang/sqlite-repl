@@ -34,9 +34,7 @@ of a package you did not write. What changed is that saying it is no longer your
 `--include-path sqlite3=<dir>` still answers it, and takes precedence, on a machine with no
 pkg-config.
 
-Built and run against sysl **0.0.56**. The floor is `sqlite3` 0.6.1's rather than this program's, since
-the binding reads SQLite's result codes with `c const` and declares the header it needs — neither of
-which the compiler had in the 0.0.23 this file used to name.
+Built and run against sysl **0.6.0**, which is also the floor `sysl.hocon` declares.
 
 That older number is worth keeping for its reason: before 0.0.23 a dependency's top-level *directory*
 was bound rather than its modules, so all three packages here — each laid out as `sh/sysl/<name>/` —
@@ -92,7 +90,7 @@ Anything else is one SQL statement. Ctrl-D leaves too, and the history is writte
 ## What the three files are
 
 ```
-package.hocon    the three dependencies, and what the program needs of the machine
+sysl.hocon       the three dependencies, and what the program needs of the machine
 main.sysl        the program
 sysl.sum         the digest of what was fetched, written by the first run
 ```
