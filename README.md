@@ -34,7 +34,7 @@ of a package you did not write. What changed is that saying it is no longer your
 `--include-path sqlite3=<dir>` still answers it, and takes precedence, on a machine with no
 pkg-config.
 
-Built and run against sysl **0.6.0**, which is also the floor `sysl.hocon` declares.
+Built and run against sysl **0.9.0**, which is also the floor `sysl.hocon` declares.
 
 That older number is worth keeping for its reason: before 0.0.23 a dependency's top-level *directory*
 was bound rather than its modules, so all three packages here — each laid out as `sh/sysl/<name>/` —
