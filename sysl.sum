@@ -2,3 +2,4 @@ github.com/sysl-lang/linenoise v0.3.1 sha256:32212b7a1efcd03dba0948a661c3880b66f
 github.com/sysl-lang/sqlite3 v0.7.1 sha256:d99158392c6e124266e84f03261b05bf7a5111f8f38633b170681fed5b091a27
 github.com/sysl-lang/table v0.1.5 sha256:97a5f13856259d72d568a6ea8ef5b92ab0af67a21ec546ac15618a9cfa25bebe
 github.com/sysl-lang/table v0.1.6 sha256:90ff8615080d5440631dee4770d7287cadddddc9b9dd05ab7c9b63150a33f915
+github.com/sysl-lang/table v0.1.7 sha256:97a70762e44f1410e4701db51c66ff1f3987bf86861c09b30934a81167fbf8e0

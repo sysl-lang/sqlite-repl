@@ -155,9 +155,9 @@ run_one(q: &Query, style: Style)
     else
         val n = outcome.unwrap()
 
-        if ncols == 0 then print("ok")
-        elif n == 1 then print("1 row")
-        else print(s"$n rows")
+        if ncols == 0 then println("ok")
+        elif n == 1 then println("1 row")
+        else println(s"$n rows")
 end run_one
 
 // -- The commands that are not SQL -------------------------------------------------------------------
@@ -175,14 +175,14 @@ style_of(name: string) -> Option[Style]
 end style_of
 
 help()
-    print("  .help            this")
-    print("  .tables          the tables and views in this database")
-    print("  .schema          the SQL that made them")
-    print("  .style <name>    plain, ascii, light, heavy, double, rounded, markdown")
-    print("  .quit            leave, saving the history")
-    print("")
-    print("  Anything else is SQL -- several statements to a line if you like.")
-    print("  Ctrl-D leaves too.")
+    println("  .help            this")
+    println("  .tables          the tables and views in this database")
+    println("  .schema          the SQL that made them")
+    println("  .style <name>    plain, ascii, light, heavy, double, rounded, markdown")
+    println("  .quit            leave, saving the history")
+    println("")
+    println("  Anything else is SQL -- several statements to a line if you like.")
+    println("  Ctrl-D leaves too.")
 end help
 
 // -- The loop ----------------------------------------------------------------------------------------
@@ -200,8 +200,8 @@ main(args: []string)
 
     val db = asked.unwrap()
 
-    print(s"sqlite-repl -- $path")
-    print("Type .help for the commands, or SQL for everything else.")
+    println(s"sqlite-repl -- $path")
+    println("Type .help for the commands, or SQL for everything else.")
 
     history_set_max_len(500)
     history_load(HistoryFile)
@@ -215,7 +215,7 @@ main(args: []string)
             // `Some("")` and is a different thing, which is why this is an `Option` and not a
             // string that might be empty.
             None ->
-                print("")
+                println("")
                 going = false
 
             Some(line) ->
